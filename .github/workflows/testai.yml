@@ -1,0 +1,13 @@
+name: Testai
+on:
+  push:
+  pull_request:
+
+jobs:
+  bash-testai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Failo patikros
+        run: ./testai.sh
+        working-directory: failai
